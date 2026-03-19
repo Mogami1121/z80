@@ -1,0 +1,51 @@
+|SLD.data.version|1
+||K|KEYWORDS|keyword1,keyword2,keyword3
+sldopt.asm|1||0|-1|-1|Z|pages.size:8192,pages.count:224,slots.count:8,slots.adr:0,8192,16384,24576,32768,40960,49152,57344
+sldopt.asm|3||0|4|32768|K|; some eol comments with keyword1 included
+sldopt.asm|3||0|4|32768|T|
+sldopt.asm|4||0|4|32769|T|
+sldopt.asm|5||0|4|32770|K|; full line comment with keyword2 included (line without code)
+sldopt.asm|7||0|4|32770|K|; some keyword3 here
+sldopt.asm|7||0|4|32770|F|label1
+sldopt.asm|7||0|4|32770|L|,label1,
+sldopt.asm|8||0|4|32773|F|label2
+sldopt.asm|8||0|4|32773|L|,label2,
+sldopt.asm|13||0|4|32776|K|; some keyword1 also after SLDOPT specified (should not matter)
+sldopt.asm|13||0|4|32776|T|
+sldopt.asm|14||0|4|32777|T|
+sldopt.asm|17||0|100|50000|K|; keyword2 in displacement block (displaced address reported)
+sldopt.asm|17||0|100|50000|T|
+sldopt.asm|26||22|1|60000|K|; WPMEM keyword1
+sldopt.asm|26||23|1|60001|K|; keyword3
+sldopt.asm|26||23|1|60001|T|
+sldopt.asm|27||0|1|60002|F|someData
+sldopt.asm|27||0|1|60002|L|,someData,
+sldopt.asm|28||22|1|60004|K|; WPMEM keyword1
+sldopt.asm|28||23|1|60005|K|; keyword3
+sldopt.asm|28||23|1|60005|T|
+sldopt.asm|22||37|1|60006|K|; WPMEM keyword1
+sldopt.asm|23||37|1|60007|K|; keyword3
+sldopt.asm|23||37|1|60007|T|
+sldopt.asm|39||22|1|60008|K|; WPMEM keyword1
+sldopt.asm|39||23|1|60009|K|; keyword3
+sldopt.asm|39||23|1|60009|T|
+sldopt.asm|44||61|1|60010|T|
+sldopt.asm|54||62|1|60011|T|
+sldopt.asm|62||49|1|60012|T|
+sldopt.asm|56||62|1|60013|T|
+sldopt.asm|63||49|1|60014|T|
+sldopt.asm|44||64|1|60015|T|
+sldopt.asm|68||0|1|60016|T|
+sldopt.i.asm|3|sldopt.asm|69|1|60017|T|
+sldopt.i.asm|9|sldopt.asm|70|1|60018|T|
+sldopt.asm|71||0|1|60019|T|
+sldopt.asm|22||72|1|60020|K|; WPMEM keyword1
+sldopt.asm|23||72|1|60021|K|; keyword3
+sldopt.asm|23||72|1|60021|T|
+sldopt.asm|73|sldopt.i.asm|14|1|60022|T|
+sldopt.asm|74||0|1|60023|T|
+sldopt.asm|75||22|1|60024|K|; WPMEM keyword1
+sldopt.asm|75||23|1|60025|K|; keyword3
+sldopt.asm|75||23|1|60025|T|
+sldopt.asm|80|sldopt.i.asm|24|1|60026|T|
+sldopt.i.asm|19|sldopt.asm|81|1|60027|T|
